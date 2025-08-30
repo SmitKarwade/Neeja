@@ -621,13 +621,13 @@ class VoiceInputActivity : ComponentActivity() {
                                 }
                             )
 
-                            if (message.isFromUser) {
-                                Spacer(modifier = Modifier.width(4.dp))
-                                DeliveryTicks(
-                                    status = message.deliveryStatus,
-                                    modifier = Modifier
-                                )
-                            }
+//                            if (message.isFromUser) {
+//                                Spacer(modifier = Modifier.width(4.dp))
+//                                DeliveryTicks(
+//                                    status = message.deliveryStatus,
+//                                    modifier = Modifier
+//                                )
+//                            }
                         }
                     }
                 }
